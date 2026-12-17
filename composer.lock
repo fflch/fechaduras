@@ -7263,16 +7263,16 @@
         },
         {
             "name": "uspdev/wsfoto",
-            "version": "2.0.2",
+            "version": "2.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/uspdev/wsfoto.git",
-                "reference": "8129b629b8da6c9b6b708d3c7188046e97ffc2f6"
+                "reference": "1d2baf01200de7e7cafe33a37e57cfabaf5c45ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/uspdev/wsfoto/zipball/8129b629b8da6c9b6b708d3c7188046e97ffc2f6",
-                "reference": "8129b629b8da6c9b6b708d3c7188046e97ffc2f6",
+                "url": "https://api.github.com/repos/uspdev/wsfoto/zipball/1d2baf01200de7e7cafe33a37e57cfabaf5c45ea",
+                "reference": "1d2baf01200de7e7cafe33a37e57cfabaf5c45ea",
                 "shasum": ""
             },
             "type": "library",
@@ -7296,9 +7296,10 @@
             "homepage": "https://github.com/uspdev/wsfoto",
             "support": {
                 "issues": "https://github.com/uspdev/wsfoto/issues",
-                "source": "https://github.com/uspdev/wsfoto/tree/2.0.2"
+                "source": "https://github.com/uspdev/wsfoto/tree/2.0.4"
             },
-            "time": "2022-03-25T21:05:01+00:00"
+            "time": "2026-12-17T12:07:16+00:00",
+            "published-time": "2026-12-17T12:08:05+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
@@ -10344,5 +10345,5 @@
         "php": "^8.2"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
